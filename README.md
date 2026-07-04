@@ -44,7 +44,7 @@ rscope-a-skill/
 先克隆仓库:
 
 ```bash
-git clone https://github.com/<your-username>/rscope-a-skill.git
+git clone https://github.com/calven-qi/rscope-a-skill.git
 ```
 
 ### Codex CLI
@@ -85,3 +85,9 @@ cp -r rscope-a-skill/codex/rscope-a ~/.claude/skills/
 政策分析、客户画像、数据清洗、报告生成、PPT 大纲、经营分析、合规审查、市场分析、会议纪要、周报复盘等高频或高风险任务。
 
 临时查个事实、改一句措辞这类一次性小任务**不会**触发全流程。
+
+## License
+
+本项目采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)(署名 4.0 国际)协议。
+
+你可以自由地复制、分发、修改和商用本项目内容,但**必须署名**:注明原作者 [calven-qi](https://github.com/calven-qi),附上本仓库链接及协议链接,并说明是否对原内容做了修改。完整条款见 [LICENSE](LICENSE)。
