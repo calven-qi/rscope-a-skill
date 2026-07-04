@@ -50,6 +50,7 @@ git clone https://github.com/calven-qi/rscope-a-skill.git
 ### Codex CLI
 
 ```bash
+mkdir -p ~/.codex/skills
 cp -r rscope-a-skill/codex/rscope-a ~/.codex/skills/
 ```
 
@@ -58,6 +59,7 @@ cp -r rscope-a-skill/codex/rscope-a ~/.codex/skills/
 ### OpenClaw
 
 ```bash
+mkdir -p ~/.openclaw/skills
 cp -r rscope-a-skill/openclaw/rscope-a ~/.openclaw/skills/
 ```
 
@@ -65,11 +67,16 @@ cp -r rscope-a-skill/openclaw/rscope-a ~/.openclaw/skills/
 
 ### Claude Code
 
-Codex 版本与 Claude Code 完全兼容:
+Codex 版本同样遵循 Claude Code 的 Agent Skills 目录规范,可直接安装(以你当前 Claude Code 版本的实际加载结果为准):
 
 ```bash
+mkdir -p ~/.claude/skills
 cp -r rscope-a-skill/codex/rscope-a ~/.claude/skills/
 ```
+
+### 验证安装
+
+新会话中对 AI 说"用 R-SCOPE-A 拆解一个任务"。如果它先输出适用判断和任务拆解结果(而不是直接干活),说明 skill 已生效。
 
 ## 使用
 
