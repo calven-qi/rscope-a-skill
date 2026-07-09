@@ -78,7 +78,23 @@ cp -r rscope-a-skill/codex/rscope-a ~/.claude/skills/
 
 新会话中对 AI 说"用 R-SCOPE-A 拆解一个任务"。如果它先输出适用判断和任务拆解结果(而不是直接干活),说明 skill 已生效。
 
-## 使用
+## 更新
+
+安装的是复制品,不会自动同步——仓库每次更新后,每台机器都要重新拉取并覆盖。下面一条命令搞定,**更新后重开会话才生效**。
+
+**OpenClaw(macOS / Linux):**
+
+```bash
+cd /tmp && rm -rf rscope-a-skill && git clone https://github.com/calven-qi/rscope-a-skill.git && rm -rf ~/.openclaw/skills/rscope-a && cp -r rscope-a-skill/openclaw/rscope-a ~/.openclaw/skills/
+```
+
+**OpenClaw(Windows PowerShell):**
+
+```powershell
+$t="$env:TEMP\rscope-a-skill"; Remove-Item $t -Recurse -Force -EA SilentlyContinue; git clone https://github.com/calven-qi/rscope-a-skill.git $t; Remove-Item "$HOME\.openclaw\skills\rscope-a" -Recurse -Force -EA SilentlyContinue; Copy-Item "$t\openclaw\rscope-a" "$HOME\.openclaw\skills\" -Recurse -Force
+```
+
+> 其他平台只需替换路径:Codex 用 `codex/rscope-a` → `~/.codex/skills`;Claude Code 用 `codex/rscope-a` → `~/.claude/skills`。
 
 安装后无需任何配置,两种触发方式:
 
